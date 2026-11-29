@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:14:08.635Z",
+  "updated": "2026-11-29T05:03:30.090Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "l6I9_EOaCJw",
+      "title": "VIỆT KIẾM HÀNH: Võ Lâm Việt Nam! Hành Tẩu Giang Hồ Trên Đất Đại Việt",
+      "description": "Việt Kiếm Hành – tựa game MMORPG 2D kiếm hiệp lấy cảm hứng từ lịch sử Việt Nam thời nhà Lý, đưa game thủ trở về hành tẩu ...",
+      "thumbnail": "https://i.ytimg.com/vi/l6I9_EOaCJw/hqdefault.jpg",
+      "published": "2026-11-29T01:38:46Z",
+      "duration": 404,
+      "url": "https://www.youtube.com/watch?v=l6I9_EOaCJw"
+    },
     {
       "id": "F8Aytrbxsf8",
       "title": "Kiếm hiệp Trung nặng đạo nghĩa, còn Hiệp Khách Giang Hồ lại hài hước, lầy lội cực cuốn! #Yulgang",
@@ -51,15 +60,6 @@
       "published": "2026-11-23T13:16:26Z",
       "duration": 499,
       "url": "https://www.youtube.com/watch?v=WmH18YWSvrc"
-    },
-    {
-      "id": "sDRfchzd68I",
-      "title": "Không Có Máy Chơi GTA VI? Thử Ngay Game Thế Giới Mở Kiểu GTA Trên Mobile!",
-      "description": "GTA 6 đã chính thức ra mắt nhưng hiện tại vẫn chưa có phiên bản dành cho Android và iOS. Vậy game thủ mobile muốn trải ...",
-      "thumbnail": "https://i.ytimg.com/vi/sDRfchzd68I/hqdefault.jpg",
-      "published": "2026-11-22T09:02:16Z",
-      "duration": 509,
-      "url": "https://www.youtube.com/watch?v=sDRfchzd68I"
     }
   ]
 }
