@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:03:07.671Z",
+  "updated": "2026-12-01T13:42:43.670Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,24 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "XhR2pq-5zLc",
+      "title": "Azur Promilia Mobile Gameplay | Exploring the Beautiful Anime Open World – No Commentary",
+      "description": "Experience **Azur Promilia Mobile Gameplay** in this 32-minute gameplay video! Join me on an adventure through the beautiful ...",
+      "thumbnail": "https://i.ytimg.com/vi/XhR2pq-5zLc/hqdefault.jpg",
+      "published": "2026-12-01T12:42:41Z",
+      "duration": 1950,
+      "url": "https://www.youtube.com/watch?v=XhR2pq-5zLc"
+    },
+    {
+      "id": "pdnjME1LSiw",
+      "title": "ANANTA vs Neverness to Everness (NTE): Hai &quot;GTA Anime&quot; Này Giống Và Khác Nhau Ở Đâu?",
+      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Đã bao giờ anh em xem trailer ANANTA (Naked Rain / NetEase x ...",
+      "thumbnail": "https://i.ytimg.com/vi/pdnjME1LSiw/hqdefault.jpg",
+      "published": "2026-12-01T00:53:06Z",
+      "duration": 682,
+      "url": "https://www.youtube.com/watch?v=pdnjME1LSiw"
+    },
     {
       "id": "l6I9_EOaCJw",
       "title": "VIỆT KIẾM HÀNH: Võ Lâm Việt Nam! Hành Tẩu Giang Hồ Trên Đất Đại Việt",
@@ -42,24 +60,6 @@
       "published": "2026-11-26T05:51:33Z",
       "duration": 546,
       "url": "https://www.youtube.com/watch?v=BFBOpaxTL6E"
-    },
-    {
-      "id": "EufQsNEoG0E",
-      "title": "Hướng Dẫn Tải GANGSTAR MIRAGE CITY ONLINE: Game Giống GTA Online Trên Mobile!  #GTAMobile",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/EufQsNEoG0E/hqdefault.jpg",
-      "published": "2026-11-24T00:00:42Z",
-      "duration": 75,
-      "url": "https://www.youtube.com/watch?v=EufQsNEoG0E"
-    },
-    {
-      "id": "WmH18YWSvrc",
-      "title": "GANGSTAR MIRAGE CITY ONLINE: Game Giống GTA Online Trên Mobile! Hướng Dẫn Tải Android, iOS &amp; PC",
-      "description": "Gangstar Mirage City Online – tựa game thế giới mở mang phong cách GTA Online trên điện thoại, kế thừa tinh thần của dòng ...",
-      "thumbnail": "https://i.ytimg.com/vi/WmH18YWSvrc/hqdefault.jpg",
-      "published": "2026-11-23T13:16:26Z",
-      "duration": 499,
-      "url": "https://www.youtube.com/watch?v=WmH18YWSvrc"
     }
   ]
 }
