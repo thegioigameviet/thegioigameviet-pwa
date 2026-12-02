@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:42:43.670Z",
+  "updated": "2026-12-02T14:46:34.287Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "hDZpIYR0dec",
+      "title": "Cách Tải Azur Promilia Bản Nhật Trên Android, iOS &amp; PC + Bản Việt Hóa (Không Cần Fake IP!)",
+      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Siêu phẩm nhập vai thế giới mở anime thu phục sinh vật Kibo của ...",
+      "thumbnail": "https://i.ytimg.com/vi/hDZpIYR0dec/hqdefault.jpg",
+      "published": "2026-12-02T01:24:44Z",
+      "duration": 376,
+      "url": "https://www.youtube.com/watch?v=hDZpIYR0dec"
+    },
     {
       "id": "XhR2pq-5zLc",
       "title": "Azur Promilia Mobile Gameplay | Exploring the Beautiful Anime Open World – No Commentary",
@@ -51,15 +60,6 @@
       "published": "2026-11-27T02:10:20Z",
       "duration": 421,
       "url": "https://www.youtube.com/watch?v=tRage1uY_8k"
-    },
-    {
-      "id": "BFBOpaxTL6E",
-      "title": "Giang Hồ Hàn Quốc Khác Gì Kiếm Hiệp Trung Quốc? | Hiệp Khách: Bảo Khí Trở Lại",
-      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Nhắc đến dòng game võ hiệp tuổi thơ, Hiệp Khách Giang Hồ ...",
-      "thumbnail": "https://i.ytimg.com/vi/BFBOpaxTL6E/hqdefault.jpg",
-      "published": "2026-11-26T05:51:33Z",
-      "duration": 546,
-      "url": "https://www.youtube.com/watch?v=BFBOpaxTL6E"
     }
   ]
 }
