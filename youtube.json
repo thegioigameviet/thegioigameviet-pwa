@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:12:47.426Z",
+  "updated": "2026-12-04T12:29:53.635Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "74RHIIgn6uk",
+      "title": "PHANTOM BLADE ZERO ĐÃ CÓ BẢN MOBILE? Huyễn Mộng Vô Niên Khiến Game Thủ Chú Ý!",
+      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Trong lúc cộng đồng PC và Console vẫn đang mòn mỏi chờ đợi siêu ...",
+      "thumbnail": "https://i.ytimg.com/vi/74RHIIgn6uk/hqdefault.jpg",
+      "published": "2026-12-04T01:38:38Z",
+      "duration": 351,
+      "url": "https://www.youtube.com/watch?v=74RHIIgn6uk"
+    },
     {
       "id": "hDZpIYR0dec",
       "title": "Cách Tải Azur Promilia Bản Nhật Trên Android, iOS &amp; PC + Bản Việt Hóa (Không Cần Fake IP!)",
@@ -51,15 +60,6 @@
       "published": "2026-11-28T01:40:19Z",
       "duration": 102,
       "url": "https://www.youtube.com/watch?v=F8Aytrbxsf8"
-    },
-    {
-      "id": "tRage1uY_8k",
-      "title": "Hướng Dẫn Cài &quot;DLSS 5&quot; Cho Where Winds Meet Mobile – Mở Khóa 120 FPS!",
-      "description": "Bạn muốn chơi Where Winds Meet trên điện thoại với hình ảnh mượt mà hơn như DLSS 5 trên PC? Trong video hôm nay, Thế ...",
-      "thumbnail": "https://i.ytimg.com/vi/tRage1uY_8k/hqdefault.jpg",
-      "published": "2026-11-27T02:10:20Z",
-      "duration": 421,
-      "url": "https://www.youtube.com/watch?v=tRage1uY_8k"
     }
   ]
 }
