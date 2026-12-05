@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:29:33.025Z",
+  "updated": "2026-12-05T15:01:26.383Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "0eUC4ftCnEs",
+      "title": "HoYoverse Hết Ý Tưởng Làm Game Anime? Petit Planet Là Bước Lùi Hay Nước Cờ Táo Bạo?",
+      "description": "HoYoverse hết ý tưởng làm game Anime rồi sao? Sau thành công của Genshin Impact, Honkai: Star Rail và Zenless Zone Zero, ...",
+      "thumbnail": "https://i.ytimg.com/vi/0eUC4ftCnEs/hqdefault.jpg",
+      "published": "2026-12-05T08:39:09Z",
+      "duration": 608,
+      "url": "https://www.youtube.com/watch?v=0eUC4ftCnEs"
+    },
     {
       "id": "74RHIIgn6uk",
       "title": "PHANTOM BLADE ZERO ĐÃ CÓ BẢN MOBILE? Huyễn Mộng Vô Niên Khiến Game Thủ Chú Ý!",
@@ -51,15 +60,6 @@
       "published": "2026-11-29T01:38:46Z",
       "duration": 404,
       "url": "https://www.youtube.com/watch?v=l6I9_EOaCJw"
-    },
-    {
-      "id": "F8Aytrbxsf8",
-      "title": "Kiếm hiệp Trung nặng đạo nghĩa, còn Hiệp Khách Giang Hồ lại hài hước, lầy lội cực cuốn! #Yulgang",
-      "description": "Kiếm hiệp Trung: Đại hiệp gánh cả thiên hạ. Giang hồ Hàn (Hiệp Khách Giang Hồ): Đại hiệp ham vui, mê mỹ nhân, bật cười ...",
-      "thumbnail": "https://i.ytimg.com/vi/F8Aytrbxsf8/hqdefault.jpg",
-      "published": "2026-11-28T01:40:19Z",
-      "duration": 102,
-      "url": "https://www.youtube.com/watch?v=F8Aytrbxsf8"
     }
   ]
 }
