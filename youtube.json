@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:09:15.717Z",
+  "updated": "2026-12-08T09:25:40.895Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "zTDmQdRe0HQ",
+      "title": "Silver Palace – Khi Genshin Impact Và Wuthering Waves Có Đối Thủ Là Một Thám Tử!",
+      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Vào ngày 14/12 tới đây, làng game thế giới mở anime sẽ chính thức ...",
+      "thumbnail": "https://i.ytimg.com/vi/zTDmQdRe0HQ/hqdefault.jpg",
+      "published": "2026-12-08T02:08:57Z",
+      "duration": 494,
+      "url": "https://www.youtube.com/watch?v=zTDmQdRe0HQ"
+    },
     {
       "id": "p7mtBT04U4M",
       "title": "Hướng Dẫn Việt Hóa Azur Promilia Trên Di Động Không Cần Root! Tiếng Việt 100%",
@@ -51,15 +60,6 @@
       "published": "2026-12-01T12:42:41Z",
       "duration": 1950,
       "url": "https://www.youtube.com/watch?v=XhR2pq-5zLc"
-    },
-    {
-      "id": "pdnjME1LSiw",
-      "title": "ANANTA vs Neverness to Everness (NTE): Hai &quot;GTA Anime&quot; Này Giống Và Khác Nhau Ở Đâu?",
-      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Đã bao giờ anh em xem trailer ANANTA (Naked Rain / NetEase x ...",
-      "thumbnail": "https://i.ytimg.com/vi/pdnjME1LSiw/hqdefault.jpg",
-      "published": "2026-12-01T00:53:06Z",
-      "duration": 682,
-      "url": "https://www.youtube.com/watch?v=pdnjME1LSiw"
     }
   ]
 }
