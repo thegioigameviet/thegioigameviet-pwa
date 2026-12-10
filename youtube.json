@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:03:36.663Z",
+  "updated": "2026-12-10T02:08:56.364Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "-hyL_xfscck",
+      "title": "Tại Sao Võ Lâm Truyền Kỳ Hơn 20 Năm Tuổi Vẫn Sống Khỏe Trước Where Winds Meet &amp; Nghịch Thủy Hàn?",
+      "description": "Nếu đặt Võ Lâm Truyền Kỳ cạnh những bom tấn kiếm hiệp thế hệ mới như Where Winds Meet (Yên Vân Thập Lục Thanh) hay ...",
+      "thumbnail": "https://i.ytimg.com/vi/-hyL_xfscck/hqdefault.jpg",
+      "published": "2026-12-10T01:58:33Z",
+      "duration": 587,
+      "url": "https://www.youtube.com/watch?v=-hyL_xfscck"
+    },
     {
       "id": "zTDmQdRe0HQ",
       "title": "Silver Palace – Khi Genshin Impact Và Wuthering Waves Có Đối Thủ Là Một Thám Tử!",
@@ -51,15 +60,6 @@
       "published": "2026-12-02T01:24:44Z",
       "duration": 376,
       "url": "https://www.youtube.com/watch?v=hDZpIYR0dec"
-    },
-    {
-      "id": "XhR2pq-5zLc",
-      "title": "Azur Promilia Mobile Gameplay | Exploring the Beautiful Anime Open World – No Commentary",
-      "description": "Experience **Azur Promilia Mobile Gameplay** in this 32-minute gameplay video! Join me on an adventure through the beautiful ...",
-      "thumbnail": "https://i.ytimg.com/vi/XhR2pq-5zLc/hqdefault.jpg",
-      "published": "2026-12-01T12:42:41Z",
-      "duration": 1950,
-      "url": "https://www.youtube.com/watch?v=XhR2pq-5zLc"
     }
   ]
 }
