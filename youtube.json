@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:48:12.171Z",
+  "updated": "2026-12-11T13:13:08.219Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "F7FhzMlShDE",
+      "title": "VNG Bỏ Game Kiếm Hiệp, Chuyển Sang Game ANIME? ANANTA Được Đầu Tư Khủng!",
+      "description": "Nhắc đến VNG, cái tên đầu tiên hiện lên trong tâm trí phần lớn game thủ Việt luôn là những tượng đài kiếm hiệp như Võ Lâm ...",
+      "thumbnail": "https://i.ytimg.com/vi/F7FhzMlShDE/hqdefault.jpg",
+      "published": "2026-12-11T01:54:21Z",
+      "duration": 605,
+      "url": "https://www.youtube.com/watch?v=F7FhzMlShDE"
+    },
     {
       "id": "-hyL_xfscck",
       "title": "Tại Sao Võ Lâm Truyền Kỳ Hơn 20 Năm Tuổi Vẫn Sống Khỏe Trước Where Winds Meet &amp; Nghịch Thủy Hàn?",
@@ -51,15 +60,6 @@
       "published": "2026-12-04T01:38:38Z",
       "duration": 351,
       "url": "https://www.youtube.com/watch?v=74RHIIgn6uk"
-    },
-    {
-      "id": "hDZpIYR0dec",
-      "title": "Cách Tải Azur Promilia Bản Nhật Trên Android, iOS &amp; PC + Bản Việt Hóa (Không Cần Fake IP!)",
-      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Siêu phẩm nhập vai thế giới mở anime thu phục sinh vật Kibo của ...",
-      "thumbnail": "https://i.ytimg.com/vi/hDZpIYR0dec/hqdefault.jpg",
-      "published": "2026-12-02T01:24:44Z",
-      "duration": 376,
-      "url": "https://www.youtube.com/watch?v=hDZpIYR0dec"
     }
   ]
 }
