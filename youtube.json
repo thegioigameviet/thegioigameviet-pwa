@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:13:08.219Z",
+  "updated": "2026-12-12T09:03:26.620Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "kjH2-1grH6E",
+      "title": "Cách Tải Silver Palace Trên Android &amp; iOS Tại Việt Nam | Tin Vui Việt Hóa!",
+      "description": "Siêu phẩm anime thế giới mở kết hợp trinh thám phá án Silver Palace sẽ chính thức Open Global vào ngày 14/12 tới đây! Hiện tại ...",
+      "thumbnail": "https://i.ytimg.com/vi/kjH2-1grH6E/hqdefault.jpg",
+      "published": "2026-12-12T05:51:52Z",
+      "duration": 491,
+      "url": "https://www.youtube.com/watch?v=kjH2-1grH6E"
+    },
     {
       "id": "F7FhzMlShDE",
       "title": "VNG Bỏ Game Kiếm Hiệp, Chuyển Sang Game ANIME? ANANTA Được Đầu Tư Khủng!",
@@ -51,15 +60,6 @@
       "published": "2026-12-05T08:39:09Z",
       "duration": 608,
       "url": "https://www.youtube.com/watch?v=0eUC4ftCnEs"
-    },
-    {
-      "id": "74RHIIgn6uk",
-      "title": "PHANTOM BLADE ZERO ĐÃ CÓ BẢN MOBILE? Huyễn Mộng Vô Niên Khiến Game Thủ Chú Ý!",
-      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Trong lúc cộng đồng PC và Console vẫn đang mòn mỏi chờ đợi siêu ...",
-      "thumbnail": "https://i.ytimg.com/vi/74RHIIgn6uk/hqdefault.jpg",
-      "published": "2026-12-04T01:38:38Z",
-      "duration": 351,
-      "url": "https://www.youtube.com/watch?v=74RHIIgn6uk"
     }
   ]
 }
