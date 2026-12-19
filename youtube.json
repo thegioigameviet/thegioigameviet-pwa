@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:29:42.672Z",
+  "updated": "2026-12-19T03:32:26.648Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "CSPrvtm7LwI",
+      "title": "Võ Lâm Truyền Kỳ EVO Giống Nghịch Thủy Hàn Đến Mức Nào? Soi 3 Môn Phái Khiến Fan Giật Mình!",
+      "description": "Nếu đã từng trải nghiệm bom tấn kiếm hiệp Nghịch Thủy Hàn của NetEase, khi bước chân vào phiên bản Beta Test của Võ Lâm ...",
+      "thumbnail": "https://i.ytimg.com/vi/CSPrvtm7LwI/hqdefault.jpg",
+      "published": "2026-12-19T01:35:24Z",
+      "duration": 488,
+      "url": "https://www.youtube.com/watch?v=CSPrvtm7LwI"
+    },
     {
       "id": "fEowL1dvSrA",
       "title": "Võ Lâm Truyền Kỳ EVO Có Gì Hay? Phân Tích 6 Môn Phái Và 24 Bộ Kỹ Năng!",
@@ -51,15 +60,6 @@
       "published": "2026-12-08T02:08:57Z",
       "duration": 494,
       "url": "https://www.youtube.com/watch?v=zTDmQdRe0HQ"
-    },
-    {
-      "id": "p7mtBT04U4M",
-      "title": "Hướng Dẫn Việt Hóa Azur Promilia Trên Di Động Không Cần Root! Tiếng Việt 100%",
-      "description": "Hướng dẫn Việt hóa Azur Promilia phiên bản Nhật trên Android 11 trở lên mà KHÔNG CẦN ROOT MÁY! Công cụ Việt hóa do Đạt ...",
-      "thumbnail": "https://i.ytimg.com/vi/p7mtBT04U4M/hqdefault.jpg",
-      "published": "2026-12-06T09:02:05Z",
-      "duration": 423,
-      "url": "https://www.youtube.com/watch?v=p7mtBT04U4M"
     }
   ]
 }
