@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:47:39.974Z",
+  "updated": "2026-12-20T03:14:47.835Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "4_qvTwSBNBM",
+      "title": "Cách Tải Dị Nhân Chi Hạ (Android, iOS, PC) + Đã Có Việt Hóa! Hướng Dẫn Chi Tiết",
+      "description": "Dị Nhân Chi Hạ (The Hidden Ones) – tựa game hành động đối kháng 3D chuyển thể từ Nhất Nhân Chi Hạ do MoreFun Studios ...",
+      "thumbnail": "https://i.ytimg.com/vi/4_qvTwSBNBM/hqdefault.jpg",
+      "published": "2026-12-20T01:03:22Z",
+      "duration": 494,
+      "url": "https://www.youtube.com/watch?v=4_qvTwSBNBM"
+    },
     {
       "id": "CSPrvtm7LwI",
       "title": "Võ Lâm Truyền Kỳ EVO Giống Nghịch Thủy Hàn Đến Mức Nào? Soi 3 Môn Phái Khiến Fan Giật Mình!",
@@ -51,15 +60,6 @@
       "published": "2026-12-10T01:58:33Z",
       "duration": 587,
       "url": "https://www.youtube.com/watch?v=-hyL_xfscck"
-    },
-    {
-      "id": "zTDmQdRe0HQ",
-      "title": "Silver Palace – Khi Genshin Impact Và Wuthering Waves Có Đối Thủ Là Một Thám Tử!",
-      "description": "Chào mừng anh em đã quay trở lại với Thế Giới Game Việt! Vào ngày 14/12 tới đây, làng game thế giới mở anime sẽ chính thức ...",
-      "thumbnail": "https://i.ytimg.com/vi/zTDmQdRe0HQ/hqdefault.jpg",
-      "published": "2026-12-08T02:08:57Z",
-      "duration": 494,
-      "url": "https://www.youtube.com/watch?v=zTDmQdRe0HQ"
     }
   ]
 }
