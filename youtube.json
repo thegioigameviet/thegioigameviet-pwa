@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:50:16.589Z",
+  "updated": "2026-12-22T13:19:53.552Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "X3JMBKRnP2w",
+      "title": "Nghịch Lý Where Winds Meet 2026: Ẵm 2 Giải Thế Giới, Hơn 100 Triệu Người Chơi Nhưng Steam Giảm 77%?",
+      "description": "Năm 2026 là một cột mốc cực kỳ rực rỡ nhưng cũng đầy thăng trầm của Where Winds Meet (Yến Vân Thập Lục Thanh). Một mặt ...",
+      "thumbnail": "https://i.ytimg.com/vi/X3JMBKRnP2w/hqdefault.jpg",
+      "published": "2026-12-22T07:06:27Z",
+      "duration": 841,
+      "url": "https://www.youtube.com/watch?v=X3JMBKRnP2w"
+    },
     {
       "id": "4_qvTwSBNBM",
       "title": "Cách Tải Dị Nhân Chi Hạ (Android, iOS, PC) + Đã Có Việt Hóa! Hướng Dẫn Chi Tiết",
@@ -51,15 +60,6 @@
       "published": "2026-12-11T01:54:21Z",
       "duration": 605,
       "url": "https://www.youtube.com/watch?v=F7FhzMlShDE"
-    },
-    {
-      "id": "-hyL_xfscck",
-      "title": "Tại Sao Võ Lâm Truyền Kỳ Hơn 20 Năm Tuổi Vẫn Sống Khỏe Trước Where Winds Meet &amp; Nghịch Thủy Hàn?",
-      "description": "Nếu đặt Võ Lâm Truyền Kỳ cạnh những bom tấn kiếm hiệp thế hệ mới như Where Winds Meet (Yên Vân Thập Lục Thanh) hay ...",
-      "thumbnail": "https://i.ytimg.com/vi/-hyL_xfscck/hqdefault.jpg",
-      "published": "2026-12-10T01:58:33Z",
-      "duration": 587,
-      "url": "https://www.youtube.com/watch?v=-hyL_xfscck"
     }
   ]
 }
