@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:26:50.676Z",
+  "updated": "2026-12-23T12:58:16.682Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "KcC127S9Q9A",
+      "title": "Gangstar Mirage City Khai Tử Sau 4 Tháng: Gameloft và Tencent Cũng Không Cứu Nổi &quot;GTA Online Mobile&quot;",
+      "description": "30 triệu lượt đăng ký trước, thương hiệu Gangstar 20 năm tuổi, đứng sau là Gameloft và Level Infinite (Tencent). Vậy mà chỉ sau ...",
+      "thumbnail": "https://i.ytimg.com/vi/KcC127S9Q9A/hqdefault.jpg",
+      "published": "2026-12-23T10:49:55Z",
+      "duration": 483,
+      "url": "https://www.youtube.com/watch?v=KcC127S9Q9A"
+    },
     {
       "id": "X3JMBKRnP2w",
       "title": "Nghịch Lý Where Winds Meet 2026: Ẵm 2 Giải Thế Giới, Hơn 100 Triệu Người Chơi Nhưng Steam Giảm 77%?",
@@ -51,15 +60,6 @@
       "published": "2026-12-12T05:51:52Z",
       "duration": 491,
       "url": "https://www.youtube.com/watch?v=kjH2-1grH6E"
-    },
-    {
-      "id": "F7FhzMlShDE",
-      "title": "VNG Bỏ Game Kiếm Hiệp, Chuyển Sang Game ANIME? ANANTA Được Đầu Tư Khủng!",
-      "description": "Nhắc đến VNG, cái tên đầu tiên hiện lên trong tâm trí phần lớn game thủ Việt luôn là những tượng đài kiếm hiệp như Võ Lâm ...",
-      "thumbnail": "https://i.ytimg.com/vi/F7FhzMlShDE/hqdefault.jpg",
-      "published": "2026-12-11T01:54:21Z",
-      "duration": 605,
-      "url": "https://www.youtube.com/watch?v=F7FhzMlShDE"
     }
   ]
 }
