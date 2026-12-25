@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:13:48.243Z",
+  "updated": "2026-12-25T12:56:11.132Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "f_XOOp0MjvA",
+      "title": "Thất Giới Mộng Đàm: Game Tu Tiên Thế Giới Mở Ra Mắt 08/01, Đã Có Việt Hóa!",
+      "description": "Anh em đang tìm kiếm một tựa game tu tiên thế giới mở mới để trải nghiệm trong đầu năm 2027? Hôm nay, mình sẽ cùng anh em ...",
+      "thumbnail": "https://i.ytimg.com/vi/f_XOOp0MjvA/hqdefault.jpg",
+      "published": "2026-12-25T07:49:49Z",
+      "duration": 592,
+      "url": "https://www.youtube.com/watch?v=f_XOOp0MjvA"
+    },
     {
       "id": "KcC127S9Q9A",
       "title": "Gangstar Mirage City Khai Tử Sau 4 Tháng: Gameloft và Tencent Cũng Không Cứu Nổi &quot;GTA Online Mobile&quot;",
@@ -51,15 +60,6 @@
       "published": "2026-12-17T07:00:39Z",
       "duration": 628,
       "url": "https://www.youtube.com/watch?v=fEowL1dvSrA"
-    },
-    {
-      "id": "kjH2-1grH6E",
-      "title": "Cách Tải Silver Palace Trên Android &amp; iOS Tại Việt Nam | Tin Vui Việt Hóa!",
-      "description": "Siêu phẩm anime thế giới mở kết hợp trinh thám phá án Silver Palace sẽ chính thức Open Global vào ngày 14/12 tới đây! Hiện tại ...",
-      "thumbnail": "https://i.ytimg.com/vi/kjH2-1grH6E/hqdefault.jpg",
-      "published": "2026-12-12T05:51:52Z",
-      "duration": 491,
-      "url": "https://www.youtube.com/watch?v=kjH2-1grH6E"
     }
   ]
 }
