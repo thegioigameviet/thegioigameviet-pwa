@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:25:06.894Z",
+  "updated": "2026-12-29T14:24:09.673Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "AVr_AxnQSsg",
+      "title": "VNGGames DỪNG PHÁT HÀNH Game Dù Đã Có Giấy Phép Và Chưa Kịp Ra Mắt!",
+      "description": "Một trong những thông tin bất ngờ nhất những ngày cuối năm 2026 đối với cộng đồng game chiến thuật Tam Quốc: Tam Quốc ...",
+      "thumbnail": "https://i.ytimg.com/vi/AVr_AxnQSsg/hqdefault.jpg",
+      "published": "2026-12-29T07:27:28Z",
+      "duration": 538,
+      "url": "https://www.youtube.com/watch?v=AVr_AxnQSsg"
+    },
     {
       "id": "Uio_likkkZA",
       "title": "Steam Chính Thức Đóng Thuế Tại Việt Nam! Đóng Thuế Rồi Có Được Gỡ Chặn?",
@@ -51,15 +60,6 @@
       "published": "2026-12-20T01:03:22Z",
       "duration": 494,
       "url": "https://www.youtube.com/watch?v=4_qvTwSBNBM"
-    },
-    {
-      "id": "CSPrvtm7LwI",
-      "title": "Võ Lâm Truyền Kỳ EVO Giống Nghịch Thủy Hàn Đến Mức Nào? Soi 3 Môn Phái Khiến Fan Giật Mình!",
-      "description": "Nếu đã từng trải nghiệm bom tấn kiếm hiệp Nghịch Thủy Hàn của NetEase, khi bước chân vào phiên bản Beta Test của Võ Lâm ...",
-      "thumbnail": "https://i.ytimg.com/vi/CSPrvtm7LwI/hqdefault.jpg",
-      "published": "2026-12-19T01:35:24Z",
-      "duration": 488,
-      "url": "https://www.youtube.com/watch?v=CSPrvtm7LwI"
     }
   ]
 }
