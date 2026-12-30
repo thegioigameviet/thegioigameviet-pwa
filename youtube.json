@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:36:45.629Z",
+  "updated": "2026-12-30T13:31:12.446Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "Au6Dd_qZM5I",
+      "title": "Hướng Dẫn VIỆT HÓA Đấu La Đại Lục: Tru Tà Truyền Thuyết (Không Can Thiệp Game!)",
+      "description": "Anh em đang muốn trải nghiệm Đấu La Đại Lục: Tru Tà Truyền Thuyết nhưng lại ngại rào cản ngôn ngữ vì game hiện chỉ có bản ...",
+      "thumbnail": "https://i.ytimg.com/vi/Au6Dd_qZM5I/hqdefault.jpg",
+      "published": "2026-12-30T10:17:09Z",
+      "duration": 373,
+      "url": "https://www.youtube.com/watch?v=Au6Dd_qZM5I"
+    },
     {
       "id": "AVr_AxnQSsg",
       "title": "VNGGames DỪNG PHÁT HÀNH Game Dù Đã Có Giấy Phép Và Chưa Kịp Ra Mắt!",
@@ -51,15 +60,6 @@
       "published": "2026-12-22T07:06:27Z",
       "duration": 841,
       "url": "https://www.youtube.com/watch?v=X3JMBKRnP2w"
-    },
-    {
-      "id": "4_qvTwSBNBM",
-      "title": "Cách Tải Dị Nhân Chi Hạ (Android, iOS, PC) + Đã Có Việt Hóa! Hướng Dẫn Chi Tiết",
-      "description": "Dị Nhân Chi Hạ (The Hidden Ones) – tựa game hành động đối kháng 3D chuyển thể từ Nhất Nhân Chi Hạ do MoreFun Studios ...",
-      "thumbnail": "https://i.ytimg.com/vi/4_qvTwSBNBM/hqdefault.jpg",
-      "published": "2026-12-20T01:03:22Z",
-      "duration": 494,
-      "url": "https://www.youtube.com/watch?v=4_qvTwSBNBM"
     }
   ]
 }
