@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:58:01.603Z",
+  "updated": "2027-01-01T14:21:01.039Z",
   "channel": {
     "id": "UCOx1_ve_BdqOURfvE_5SzDQ",
     "name": "Thế Giới Game Việt",
@@ -7,6 +7,15 @@
   },
   "total": 6,
   "videos": [
+    {
+      "id": "GU-i8DFwDPQ",
+      "title": "VIỆT KIẾM HÀNH: Khi Võ Lâm Truyền Kỳ 2D Mang Dấu Ấn Đại Việt!",
+      "description": "Nhắc đến game Võ Lâm, chúng ta thường nghĩ ngay đến Thiếu Lâm, Võ Đang hay thành Biện Kinh. Vậy nếu một ngày thế giới võ ...",
+      "thumbnail": "https://i.ytimg.com/vi/GU-i8DFwDPQ/hqdefault.jpg",
+      "published": "2027-01-01T09:40:53Z",
+      "duration": 781,
+      "url": "https://www.youtube.com/watch?v=GU-i8DFwDPQ"
+    },
     {
       "id": "Au6Dd_qZM5I",
       "title": "Hướng Dẫn VIỆT HÓA Đấu La Đại Lục: Tru Tà Truyền Thuyết (Không Can Thiệp Game!)",
@@ -51,15 +60,6 @@
       "published": "2026-12-23T10:49:55Z",
       "duration": 483,
       "url": "https://www.youtube.com/watch?v=KcC127S9Q9A"
-    },
-    {
-      "id": "X3JMBKRnP2w",
-      "title": "Nghịch Lý Where Winds Meet 2026: Ẵm 2 Giải Thế Giới, Hơn 100 Triệu Người Chơi Nhưng Steam Giảm 77%?",
-      "description": "Năm 2026 là một cột mốc cực kỳ rực rỡ nhưng cũng đầy thăng trầm của Where Winds Meet (Yến Vân Thập Lục Thanh). Một mặt ...",
-      "thumbnail": "https://i.ytimg.com/vi/X3JMBKRnP2w/hqdefault.jpg",
-      "published": "2026-12-22T07:06:27Z",
-      "duration": 841,
-      "url": "https://www.youtube.com/watch?v=X3JMBKRnP2w"
     }
   ]
 }
